@@ -1,0 +1,20 @@
+import site from "./site.json";
+import group1 from "./pages-01.json";
+import group2 from "./pages-02.json";
+import group3 from "./pages-03.json";
+import group4 from "./pages-04.json";
+import group5 from "./pages-05.json";
+import group6 from "./pages-06.json";
+import group7 from "./pages-07.json";
+import group8 from "./pages-08.json";
+import group9 from "./pages-09.json";
+import group10 from "./pages-10.json";
+import group11 from "./pages-11.json";
+import group12 from "./pages-12.json";
+import group13 from "./pages-13.json";
+import group14 from "./pages-14.json";
+import group15 from "./pages-15.json";
+import group16 from "./pages-16.json";
+import group17 from "./pages-17.json";
+
+export default { ...site, pages: { ...group1, ...group2, ...group3, ...group4, ...group5, ...group6, ...group7, ...group8, ...group9, ...group10, ...group11, ...group12, ...group13, ...group14, ...group15, ...group16, ...group17 } };
